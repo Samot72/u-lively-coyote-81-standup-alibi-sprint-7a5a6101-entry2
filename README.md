@@ -13,8 +13,8 @@ Repository: `Samot72/u-lively-coyote-81-standup-alibi-sprint-7a5a6101-entry2`
 `main.ts` is a small Node program that writes a single funny one-line excuse
 for missing the morning standup meeting to `/output/entry.txt`. The excuse is
 one sentence, well under the competition's 180-character gate: an alarm clock
-that read the calendar, noticed the meeting had no agenda, and snoozed itself
-in protest.
+that read the invite — "quick sync, no agenda, three blockers" — and snoozed
+itself in protest.
 
 ## Run it
 
